@@ -32,7 +32,7 @@ recursos ausentes e capacidade real da equipe de operar a alternativa.
 | [21st.dev](https://21st.dev/) — Híbrido | Geração e descoberta de UI | [shadcn/ui](https://github.com/shadcn-ui/ui) | MIT | Biblioteca de componentes não substitui geração por IA nem catálogo hospedado |
 | [Context7](https://context7.com/) — Híbrido | Documentação atual para agentes | [Fetch MCP](https://github.com/modelcontextprotocol/servers) + documentação oficial | MIT/Apache-2.0 em transição | Não há índice curado equivalente; segurança e qualidade das fontes ficam com o projeto |
 | [Twenty Cloud](https://twenty.com/pricing) — Híbrido | CRM gerenciado | [EspoCRM](https://github.com/espocrm/espocrm) | AGPL-3.0 | Modelo de dados, UX, integrações e migração não são equivalentes |
-| [Perplexity API](https://www.perplexity.ai/api-platform) — Pago | Pesquisa com modelo e citações | [SearXNG](https://github.com/searxng/searxng) | AGPL-3.0 | Metabusca não fornece a mesma síntese, ranking ou contrato de API; um adaptador MCP é separado |
+| [Perplexity API](https://docs.perplexity.ai/docs/getting-started/overview) — Pago | Pesquisa com modelo e citações | [SearXNG](https://github.com/searxng/searxng) | AGPL-3.0 | Metabusca não fornece a mesma síntese, ranking ou contrato de API; um adaptador MCP é separado |
 
 ## Regra para novas entradas
 
